@@ -58,6 +58,6 @@ To change a scene, edit its function in `Renderer.kt`. The player and the video 
 - **See all installed apps** (`QUERY_ALL_PACKAGES`): needed to show app names. Google Play restricts this permission.
 - There is no internet permission.
 
-## Fonts
+## Licence
 
-Dela Gothic One and Figtree, both under the SIL Open Font License. The licence texts are in `app/src/main/assets/fonts`.
+The code is under the [MIT License](LICENSE). The bundled fonts, Dela Gothic One and Figtree, are under the SIL Open Font License. Their licence texts are in `app/src/main/assets/fonts`.
